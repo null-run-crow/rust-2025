@@ -1,0 +1,6 @@
+# local ignores - null-run-crow
+*.db
+*.sqlite
+.direnv/
+dist/
+.idea/
